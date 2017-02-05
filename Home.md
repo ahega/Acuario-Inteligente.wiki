@@ -16,11 +16,7 @@ Muchas personas por su trabajo u obligaciones no permanecen en su hogar todo el 
 
 Este dispositivo ademas le permitira tener una fotografia instantanea a traves de una aplicacion mobil, lo cual le permitira al usuario observar el estado de sus mascotas.
 
-![](https://bitbucket.org/repo/KydMbn/images/4160201283-a3.png)
-
-![a3.png](![](https://bitbucket.org/repo/KydMbn/images/4160201283-a3.png))
-
-![acuario.png](https://bitbucket.org/repo/KydMbn/images/11543039-acuario.png)
+![](http://thumbs.subefotos.com/bed192ad0a3fc5b37a3d26739ae486cbo.jpg)
 
 
 
