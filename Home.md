@@ -16,7 +16,7 @@ Muchas personas por su trabajo u obligaciones no permanecen en su hogar todo el 
 
 Este dispositivo ademas le permitira tener una fotografia instantanea a traves de una aplicacion mobil, lo cual le permitira al usuario observar el estado de sus mascotas.
 
-![](http://subefotos.com/ver/?bed192ad0a3fc5b37a3d26739ae486cbo.png)
+![](<a href="http://www.imagebam.com/image/bed192530913880" target="_blank"><img src="http://thumbnails117.imagebam.com/53092/bed192530913880.jpg" alt="imagebam.com"></a>)
 
 
 
